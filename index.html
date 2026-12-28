@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picu · Home</title>
+<style>
+:root{color-scheme:light dark}body{font:17px/1.65 system-ui;margin:3rem auto;max-width:42rem;padding:0 1.3rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}a{color:inherit;text-underline-offset:.25rem}
+h1{font-size:1.7rem}h2{font-size:1.15rem;margin:2rem 0 .3rem}p{margin:0}
+</style><nav><a href="#zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" lang="zh-Hant">繁體中文</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a></nav>
+<article lang="zh-Hans" id="zh-Hans"><h1>Picu</h1><p>拍摄、构图与本地修图</p><hr><p><a href="privacy.html#zh-Hans">隐私政策</a> · <a href="support.html#zh-Hans">技术支持</a></p></article>
+<article lang="zh-Hant" id="zh-Hant"><h1>Picu</h1><p>拍攝、構圖與本機修圖</p><hr><p><a href="privacy.html#zh-Hant">隱私權政策</a> · <a href="support.html#zh-Hant">技術支援</a></p></article>
+<article lang="en" id="en"><h1>Picu</h1><p>Capture, compose and edit on your device</p><hr><p><a href="privacy.html#en">Privacy Policy</a> · <a href="support.html#en">Support</a></p></article>
+<article lang="ja" id="ja"><h1>Picu</h1><p>撮影、構図の調整、端末上での写真編集</p><hr><p><a href="privacy.html#ja">プライバシーポリシー</a> · <a href="support.html#ja">サポート</a></p></article>
+<script>
+function display(){
+ const pref = location.hash.slice(1) || navigator.language;
+ const lang = /^zh/i.test(pref) ? (/Hant|TW|HK|MO/i.test(pref)?'zh-Hant':'zh-Hans') : /^ja/i.test(pref)?'ja':'en';
+ document.documentElement.lang = lang;
+ for(const section of document.querySelectorAll('article')) section.hidden = section.id !== lang;
+ document.title = document.querySelector('article:not([hidden]) h1').textContent;
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',display);display();
+</script></html>
