@@ -18,9 +18,9 @@ Picu 使用相机取景、拍照和录像。开启有声录像或实况录音时
 
 本机模型分析画面、主体、人脸位置和轮廓，用于跟踪、取景、选片和修图。编辑记录可保留选区和调整参数。偏好功能参考本机佳作、喜欢和盲选结果。可关闭偏好并删除作品。本机功能无需联网，Picu 不使用这些信息进行广告跟踪。
 
-### 可选的第三方 AI
+### 照片与 AI
 
-仅在你配置服务并确认后，拍后分析才向确认页所示服务发送压缩照片、拍摄特征、规则和喜欢状态。确认开启实时指导后，画面稳定时会自动发送预览和相机参数，直到关闭指导或离开相机。画面可能含人脸和文字。请求使用你的服务密钥，获取模型列表也需验证密钥。服务商可能关联你的账号并留存数据，期限和删除方式取决于服务商，请先查阅其政策。
+Picu 1.0 的拍摄指导和智能修图均在设备上完成。Picu 不会将照片、预览画面或拍摄参数发送给开发者或第三方 AI 服务。
 
 ### 诊断与分享
 
@@ -32,7 +32,7 @@ Picu 使用相机取景、拍照和录像。开启有声录像或实况录音时
 
 ### 管理与删除
 
-在 iOS 设置中撤销相机、麦克风或照片权限。在 Picu 相册中删除作品并清空已删除项目。在拍后分析设置中清除保存在钥匙串的密钥。清除本机数据不会删除已共享的副本或服务商留存的数据。
+可在 iOS 设置中撤销相机、麦克风和照片权限。在 Picu 中删除作品后可清空最近删除。删除本机作品不会删除你已分享的副本。
 
 ### 联系我们
 
@@ -54,9 +54,9 @@ Picu 使用相機取景、拍照和錄影。啟用有聲錄影或實況錄音時
 
 裝置端模型分析畫面、主體、臉部位置及輪廓，用於追蹤、取景、選片及修圖。編輯記錄可保留選區與調整參數。偏好功能參考本機佳作、喜愛與盲選結果。可關閉偏好並刪除作品。本機功能無須連網，Picu 不使用這些資訊追蹤廣告。
 
-### 選用的第三方 AI
+### 照片與 AI
 
-僅在你設定服務並確認後，拍後分析才向確認頁所示服務傳送壓縮照片、拍攝特徵、規則及喜愛狀態。確認啟用即時指導後，畫面穩定時會自動傳送預覽與相機參數，直到關閉指導或離開相機。畫面可能含臉部和文字。請求使用你的服務金鑰，取得模型清單也需驗證金鑰。服務商可能連結你的帳號並保留資料，期限與刪除方式依服務商而定，請先查閱其政策。
+Picu 1.0 的拍攝指導和智慧修圖均在裝置上完成。Picu 不會將照片、預覽畫面或拍攝參數傳送給開發者或第三方 AI 服務。
 
 ### 診斷與分享
 
@@ -68,7 +68,7 @@ Picu 使用相機取景、拍照和錄影。啟用有聲錄影或實況錄音時
 
 ### 管理與刪除
 
-在 iOS 設定中撤銷相機、麥克風或照片權限。在 Picu 相簿中刪除作品並清空已刪除項目。在拍後分析設定中清除鑰匙圈的金鑰。清除本機資料不會刪除已分享的副本或服務商保留的資料。
+可在 iOS 設定中撤銷相機、麥克風和照片權限。在 Picu 中刪除作品後可清空最近刪除。刪除本機作品不會刪除你已分享的副本。
 
 ### 聯絡我們
 
@@ -90,9 +90,9 @@ Picu stores captures, originals and edits in the app. You can also save new stil
 
 Local models analyze scenes, subjects, face positions and outlines for tracking, framing, selection and editing. Edits can retain masks and settings. Preferences use local highlights, favorites and comparison votes. You can turn preferences off and delete your work. These features work offline. Picu does not use this data for ad tracking.
 
-### Optional third-party AI
+### Photos and AI
 
-After you configure and confirm a service, photo review sends a compressed photo, capture features, rules and favorite status to the displayed provider. Once you confirm live guidance, it automatically sends steady previews and camera settings until you stop it or leave the camera. Images may include faces and text. Requests, including model listings, use your service key. The provider may link data to your account and retain it. Check its retention and deletion policies before use.
+Picu 1.0 runs shooting guidance and AI editing on your device. Picu does not send photos, camera previews or camera settings to the developer or third-party AI services.
 
 ### Diagnostics and sharing
 
@@ -104,7 +104,7 @@ If you subscribe to Picu Pro, Apple processes payments. Picu uses App Store tran
 
 ### Your controls
 
-Revoke camera, microphone or Photos access in iOS Settings. Delete items in Picu and empty Recently Deleted. Clear the Keychain entry in photo review settings. Local deletion does not remove shared copies or data retained by a provider.
+You can revoke camera, microphone and Photos permissions in iOS Settings. Delete items in Picu and empty Recently Deleted. Deleting local items does not remove copies you have shared.
 
 ### Contact
 
@@ -126,9 +126,9 @@ Developer joshua. For privacy, data deletion or technical support, contact truem
 
 端末上で場面や被写体、顔の位置と輪郭を解析し、追尾・構図・選択・編集に使います。編集履歴に選択範囲や調整値を保存することがあります。好みの機能は端末内の作品、お気に入り、比較投票を参照します。機能をオフにしたり作品を削除したりできます。これらはオフラインで動作し、広告追跡には使いません。
 
-### 任意の外部AI
+### 写真とAI
 
-サービスを設定し送信を確認すると、撮影後の分析では圧縮写真、撮影情報、ルール、お気に入り状態を表示された提供者に送信します。ライブガイドを確認して開始すると、停止するかカメラを離れるまで安定したプレビューと設定を自動送信します。顔や文字が含まれる場合があります。モデル一覧の取得を含むリクエストにサービスキーを使います。提供者がアカウントと関連付けて保存する場合があります。保存期間と削除方法は利用前に提供者の方針を確認してください。
+Picu 1.0 の撮影ガイドとAI編集は端末内で処理されます。Picu は写真、プレビュー映像、撮影設定を開発者や外部のAIサービスに送信しません。
 
 ### 診断と共有
 
@@ -140,7 +140,7 @@ Picu Pro を購読する場合、お支払いは Apple が処理します。Picu
 
 ### 管理と削除
 
-iOSの設定でカメラ、マイク、写真へのアクセスを取り消せます。Picuで作品を削除し、削除済み項目を空にしてください。撮影後の分析設定からキーチェーンのキーを消去できます。共有済みのコピーや提供者が保管するデータは端末から削除できません。
+iOSの設定でカメラ、マイク、写真へのアクセスを取り消せます。Picuで作品を削除し、最近削除した項目を空にできます。端末内の作品を削除しても、共有済みのコピーは削除されません。
 
 ### お問い合わせ
 
